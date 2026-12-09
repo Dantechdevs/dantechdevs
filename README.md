@@ -6,6 +6,10 @@
   />
 </div>
 
+<p align="center">
+  <img src="./tech-marquee.svg" width="100%" alt="Scrolling tech stack: PHP, Laravel, Django, React, Next.js, M-Pesa, KRA eTIMS" />
+</p>
+
 <p><img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280" alt="Dantechdevs" /></p>
 
 # Hi, I'm Daniel Ngwasi 👋
@@ -39,6 +43,12 @@ I design and build production web applications for businesses in Kenya and East 
 - **Payments and compliance**: M-Pesa (STK Push, C2B callbacks), SMS gateways, KRA eTIMS
 - **Corporate and lead-generation websites** for SMEs
 - **Documentation and proposals**: grant writing, technical documentation, CVs and references
+
+## 🔄 How My Systems Work
+
+<p align="center">
+  <img src="./data-flow.svg" width="100%" alt="Data flow: client request to Laravel/Django app, then database, M-Pesa, SMS and KRA eTIMS" />
+</p>
 
 ## 💻 Tech Stack
 
@@ -90,6 +100,10 @@ I design and build production web applications for businesses in Kenya and East 
 - Every contribution is held to the same bar: **accuracy**, **scalability** and **security**
 
 ## 🧭 Working Principles
+
+<p align="center">
+  <img src="./dev-workflow.svg" width="100%" alt="Delivery pipeline: Code, Commit, Push, CI/CD, Deploy, Iterate" />
+</p>
 
 - **Ship early**, get real users on it, and learn from what they do
 - **Iterate** in small, reviewable steps instead of big rewrites
