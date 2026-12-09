@@ -42,6 +42,12 @@ I design and build production web applications for businesses in Kenya and East 
 
 ## 💻 Tech Stack
 
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,py,laravel,django,react,nextjs,nodejs,tailwind,bootstrap,mysql,postgres,git,github,githubactions,linux,docker&perline=10" alt="Tech stack icons" />
+  </a>
+</p>
+
 | Area | Tools |
 |---|---|
 | Languages | PHP, Python, JavaScript, TypeScript, SQL |
