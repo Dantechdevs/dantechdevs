@@ -1,8 +1,4 @@
-## 🔄 How My Systems Work
 
-<p align="center">
-  <img src="./data-flow.svg" width="100%" alt="Data flow: client request to Laravel/Django app, then database, M-Pesa, SMS and KRA eTIMS" />
-</p>
 
 
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 400" width="900" height="400" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" xmlns:c2pa="http://c2pa.org/manifest">
